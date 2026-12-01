@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>ساحة النجاة 3D</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body><div id="ldwrap">جارٍ تحميل اللعبة…<small id="ldmsg"></small><button id="ldbtn" onclick="location.reload()">إعادة المحاولة</button></div><div id="err"></div><div id="rot">دوّر جوالك إلى الوضع الأفقي 📱</div><div id="g" class="lb">
+<canvas id="c"></canvas><canvas id="mm" width="84" height="84"></canvas>
+<div id="xh"></div><div id="feed"></div><div id="sc"></div><div id="wb"></div><div id="rv"></div><div id="wp"><svg id="wpi" viewBox="0 0 64 28"></svg><b id="amm">12/12</b><small id="wpn2"></small><div class="rlb"><i id="rlbi"></i></div></div><div id="hit"></div>
+<div id="hud"><span class="pl b">👥 <b id="alive">16</b></span><span class="pl r">💀 <b id="kills">0</b></span><span class="pl y">🪙 <b id="coin">500</b></span></div><div id="zt"></div>
+<div id="bars"><div id="wn">مسدس</div><div class="bar"><i id="hpb"></i></div><div class="bar sh"><i id="shb" style="width:0"></i></div></div>
+<div id="jb"><div id="jk"></div></div>
+<div class="btn" id="wall"><span>جدار حماية</span><b id="wc">3</b></div><div class="btn" id="sw"><span>تبديل</span><b id="swn"></b></div><div class="btn" id="scb"><span>🔍</span><span>2X</span></div><div class="btn" id="rn"><span>🏃</span></div><div class="btn" id="cr"><span>انحناء</span></div><div class="btn" id="pr"><span>انبطاح</span></div><div class="btn" id="mk"><span>علاج</span><b id="mkn">2</b></div><div class="btn" id="sk"><span>مهارة</span><b id="skn"></b></div><div class="btn" id="gr"><span>💣</span><b id="grn">0</b></div><div class="btn" id="kn"><span>🔪</span></div><div class="btn" id="jp"><span>قفز</span></div><div class="btn" id="fire">🔫</div>
+<div id="shop" class="hide"><div class="sh-h"><b>🛒 متجر الجولة</b><span id="shc">🪙 500</span><span id="sht"></span><button id="shgo">جاهز ✓</button></div><div class="sh-t">الأسلحة — يرتفع السعر مع قوة السلاح</div><div id="shw"></div><div class="sh-t">المعدات</div><div id="she"></div></div><div id="ued" class="hide"><div class="ue-t">✋ اسحب الأزرار لتغيير مكانها — اضغط زراً لتحديده ثم غيّر حجمه</div><div class="ue-b"><label>حجم الزر المحدد <input id="uesz" type="range" min="50" max="170" value="100"></label><button id="uers">إعادة الضبط</button><button id="uecn">إلغاء</button><button id="uesv">حفظ ✓</button></div></div><div id="rvc"></div><div id="knb"></div><div id="rvb"><span style="font-size:20px">🩹</span><span>إنعاش</span></div><div id="sqh"></div><div id="lobby"><div id="lbTop"><div id="prof" class="pn"><div id="av">😎</div><div><input id="pname" maxlength="14" aria-label="اسم اللاعب"><div class="lvrow"><span id="lvt">Lv.1</span><div class="xp"><i id="xpb"></i></div></div><div id="pid"></div></div></div><div class="cur"><span>🪙 <b id="gold"></b></span><span>💎 <b id="gems"></b> <u>+</u></span></div><div id="onc" class="pn" role="button" tabindex="0">🌐 …</div><div id="logo">ساحة النجاة</div><div class="ic"><span id="fsb">⛶</span><span id="stb">⚙</span><span>✉</span><span>👥</span></div></div>
+<div id="lbL"><button class="mn">🛒 المتجر</button><button class="mn">👑 الحظ الملكي</button><button class="mn">🎖 تصريح الفوز</button><button class="mn">📋 مهام التصريح</button><button class="mn">📅 الأحداث</button></div>
+<div id="lbR"><div id="fh"><span>👥 الأصدقاء</span><button id="addf" aria-label="إضافة صديق">➕</button></div><div id="fl"></div></div><div id="lbR0" style="display:none"><div class="fr" style="--c:#e07a5f"><i></i><span>الصقر</span><em></em></div><div class="fr" style="--c:#81b0d4"><i></i><span>ليث_77</span><em></em></div><div class="fr" style="--c:#b79ad6"><i></i><span>نمر</span><em></em></div><div class="fr" style="--c:#7fd4b0"><i></i><span>ظل</span><em></em></div></div>
+<div id="season" class="pn"><span>🏆 نهاية الموسم</span><b id="stm"></b></div>
+<div id="chat" class="pn">💬 مرحباً بك في ساحة النجاة · اسحب لتدوير الشخصية 360°</div>
+<div id="lbB"><button class="tb">🧪 مختبر</button><button class="tb">⚙ إعداد مسبق</button><button class="tb">🔫 أسلحة</button><button class="tb">🔒 الخزنة</button></div>
+<div id="play"><div id="modes"><button class="md on" data-m="br">باتل رويال<small>مصنف</small></button><button class="md" data-m="cs">كلاش سكواد<small>4 ضد 4</small></button><button class="md" data-m="dm">مبارزة<small>1 ضد 1</small></button></div><div id="rkp" class="pn"><div id="rkb" class="rb"></div><div id="rkt"><b id="rkn"></b><small id="rkm"></small><div class="rpb"><i id="rkf"></i></div></div></div><button id="start">بدء</button></div><div id="squad"></div><div id="fm" class="hide"><div class="bx"><b>إضافة صديق</b><input id="fid" inputmode="numeric" maxlength="9" placeholder="أدخل ID الصديق (9 أرقام)"><div class="br"><button id="fok">إضافة</button><button id="fno">إلغاء</button></div></div></div><div id="inv" class="hide"></div><div id="olp" class="hide"><div class="bx"><b>اللاعبون المتصلون الآن</b><div id="oll"></div><div class="br"><button id="olc">إغلاق</button></div></div></div><div id="toast"></div></div>
+<div id="ov" class="hide"><h1 id="ttl">ساحة النجاة 3D</h1><p id="msg">16 لاعباً في خريطة واحدة (دمك 200 وللبوتات 100)، والناجي الأخير يفوز. ابقَ داخل المنطقة الحمراء الآمنة واجمع الأسلحة والدروع.<br><b>جدار حماية:</b> جدار جليدي شبه شفاف يحجب الرصاص ويتحطم بعد عدد من الإصابات.<br>الجوال: اسحب يساراً للحركة، واسحب يميناً ويساراً بالإصبع الآخر لتدوير الشاشة، وزر 🔫 للإطلاق وزر «تبديل» لتغيير السلاح وزر «قفز» لتفادي الرصاص. ادخل البيوت للاختباء من الرصاص. راقب الصناديق الذهبية على الخريطة: فيها قناصة ودرع كامل وصحة ممتلئة.<br>الكمبيوتر: WASD للحركة، الفأرة للنظر، النقر للإطلاق، Q لجدار الحماية، E لتبديل السلاح، المسافة للقفز، واسحب بالفأرة للدوران.</p><button id="go">ابدأ المباراة</button></div></div>
+
+<!-- المكتبات (تُنسخ تلقائياً إلى lib/ عبر: npm run libs) -->
+<script src="lib/three.min.js"></script>
+<script src="lib/socket.io.min.js"></script>
+<!-- إعدادات اللعبة: عدّل السيرفر من هنا -->
+<script src="js/config.js"></script>
+<!-- كود اللعبة -->
+<script src="js/game.js"></script>
+<script src="js/boot.js"></script>
+</body>
+</html>

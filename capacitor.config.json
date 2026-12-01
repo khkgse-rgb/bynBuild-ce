@@ -1,0 +1,11 @@
+{
+  "appId": "com.example.arenasurvival",
+  "appName": "ساحة النجاة",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
